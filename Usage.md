@@ -1,4 +1,4 @@
-:boom: If you use Linux and want handle more than **1000 connections**, you need [increase limits of open files](https://github.com/xmrig/xmrig-proxy/wiki/Ubuntu-setup).
+:boom: If you use Linux or Unix and want handle more than **1000 connections**, you need [increase limits of open files](https://github.com/xmrig/xmrig-proxy/wiki/Ubuntu-setup).
 
 Use [config.xmrig.com](https://config.xmrig.com/proxy) to generate, edit or share configurations.
   
